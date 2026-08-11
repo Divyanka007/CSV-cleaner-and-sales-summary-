@@ -25,11 +25,3 @@
 * **Description**: Uses Pandas to calculate dataset statistics and Matplotlib to plot sales data.
 
 ---
-
-##  How to Run the Scripts
-
-1. Clone or download this repository.
-2. Ensure you have Python installed.
-3. Install required packages (for Task 6):
-   ```bash
-   pip install pandas matplotlib
