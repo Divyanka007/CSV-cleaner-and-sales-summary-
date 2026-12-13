@@ -1,27 +1,21 @@
-# simplecalculator
-  Projects Included
+---__MESSY CSV CLEANER AND SALES SUMMARY__--- 
 
-### 1. Simple Calculator (`calculator.py`)
-* **Description**: A basic CLI calculator handling addition, subtraction, multiplication, and division.
-* **Key Features**: Includes `try/except` error handling for division by zero and invalid inputs.
+_PROJECT DISCRIPTION_:
+A Python command-line tool that reads messy orders from a csv file , checks and cleans the rows , then writes a clean csv file and concise summary report .
 
-### 2. To-Do List CLI App (`todo_app.py`)
-* **Description**: A command-line interface to-do list manager.
-* **Key Features**: Supports adding, viewing, and deleting tasks with local file persistence using `JSON`.
+_KEY FEATURES_:
+-- Reads messy orders from the give csv file , checks and cleans the rows.
+-- Then rewrites the new clean csv file. 
+-- Provides with a final concise sales summary.
 
-### 3. Number Guessing Game (`guessing_game.py`)
-* **Description**: An interactive game where the computer selects a random number and the user guesses it.
-* **Key Features**: Provides feedback ("Too high" / "Too low") and tracks total attempts.
+_TOOLS USED_:
+-- Python , basic NumPy , Pandas , CSV files , Matplotlib(for optional chart).
 
-### 4. Contact Book (`contact_book.py`)
-* **Description**: A file-based contact management system.
-* **Key Features**: Allows adding, searching, displaying, and deleting contacts stored in a JSON database.
-
-### 5. Library Management System (`library_system.py`)
-* **Description**: An OOP-based library application to issue and return books.
-* **Key Features**: Tracks book availability status dynamically.
-
-### 6. Basic Data Visualization Tool (`data_vis.py`)
-* **Description**: Uses Pandas to calculate dataset statistics and Matplotlib to plot sales data.
-
----
+_BUILDING STEPS_:
+1. Read the CSV and inspect its columns, types, missing values, and duplicates.
+2. Clean whitespace and convert dates, quantities, and prices to consistent types.
+3. Define and document what happens to duplicate IDs, missing required fields, invalid dates, and non-positive quantities.
+   Never silently discard or fill questionable records.
+4. Calculate each line total and export `orders_clean.csv`.
+5. Create a small report with input/output row counts, issues found, total sales by category, and one chart if time allows.
+__________________________________________________________________________________________________________________________________________________________________
